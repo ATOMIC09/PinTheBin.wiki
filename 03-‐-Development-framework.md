@@ -48,7 +48,7 @@ Next.js is a popular React framework that is designed to make it easier to build
 ### Getting Started
 1. Create a new directory for your project and navigate to it in your terminal.
 2. Install Next.js package: `npm install next@latest`
-3. Create a Next.js project: `npx create-next-app@latest `
+3. Create a Next.js project: `npx create-next-app@latest`
 4. Run command `npm run dev` to see the first page in [http://localhost:3000](http://localhost:3000)
 
 ***
